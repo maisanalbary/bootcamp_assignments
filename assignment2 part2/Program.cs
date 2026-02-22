@@ -1,4 +1,4 @@
-﻿
+﻿// to count how many times each letter appears
 Console.WriteLine(" enter your input");
 string input = Console.ReadLine();
 Dictionary<char, int> counterChar = new Dictionary<char, int>();
